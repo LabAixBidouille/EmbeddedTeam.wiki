@@ -1,6 +1,11 @@
 [Atmel-SAM4S-Xplained-LAB-projects](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Atmel-SAM4S-Xplained-LAB-projects)
+- [SAM4S-Xplained how-to](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/SAM4S-Xplained-how-to)
+- TBD
 
 ***
 
 [LABBot](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/LABBot)
-[LABBot-hardware](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/LABBot-hardware)
+
+- [LABBot-hardware](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/LABBot-hardware)
+- TBD
+- TBD
