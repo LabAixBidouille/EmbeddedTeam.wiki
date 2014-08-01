@@ -1,3 +1,3 @@
-![](http://store.atmel.com/DataImage.ashx/10533448/190/127)
+[Atmel SAMA5-Xplained web page](http://www.atmel.com/tools/atsama5d3-xpld.aspx)
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+[Atmel Store item](http://store.atmel.com/PartDetail.aspx?q=p:10500374#)
