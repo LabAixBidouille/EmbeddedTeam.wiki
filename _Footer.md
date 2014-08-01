@@ -1,0 +1,1 @@
+![L.A.B. logo](http://wiki.labaixbidouille.com/index.php?title=Accueil)
