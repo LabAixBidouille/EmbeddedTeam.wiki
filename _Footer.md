@@ -1,1 +1,1 @@
-![L.A.B. logo](http://wiki.labaixbidouille.com/index.php?title=Accueil)
+![L.A.B. logo](http://wiki.labaixbidouille.com/images/Logo_labo-135px.png)
