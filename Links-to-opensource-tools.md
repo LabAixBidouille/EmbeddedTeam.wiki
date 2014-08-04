@@ -11,6 +11,12 @@
 - [GNU ARM Eclipse Plug-ins](http://gnuarmeclipse.livius.net/blog/)
 - [Adacore GNAT GPL](http://libre.adacore.com/)
 
+# Debug
+- [OpenOCD](http://openocd.sourceforge.net/)
+- [pyOCD](https://github.com/mbedmicro/pyOCD)
+- [CMSIS-DAP](https://github.com/mbedmicro/CMSIS-DAP)
+- [EMBedded SYStems REGister VIEW Eclipse Plugin](http://embsysregview.sourceforge.net/)
+
 # General purpose
 - [Code::Blocks](http://www.codeblocks.org/)
 - [CodeLite](http://codelite.org/)
