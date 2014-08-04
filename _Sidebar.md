@@ -21,3 +21,10 @@
 [Atmel SAMA5D3-Xplained LAB projects](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Atmel-SAMA5D3-Xplained-LAB-projects)
 - [SAMA5D3-Xplained how-to](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/SAMA5D3-Xplained-how-to)
 - TBD
+
+***
+
+Knowledge base
+- [Opensource tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-tools)
+- [Opensource frameworks]()
+- [Open Hardware]()
