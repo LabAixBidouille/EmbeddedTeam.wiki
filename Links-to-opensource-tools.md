@@ -4,12 +4,12 @@
 
 # ARM Cortex-M compilers
 - [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded/) (GCC maintained by ARM)
+- [Adacore GNAT GPL](http://libre.adacore.com/)
 
 # Embedded IDE
 - [Em::Blocks](http://www.emblocks.org/) (not fully opensource)
 - [emIDE](http://emide.org/) (seems to be Segger JLink related)
 - [GNU ARM Eclipse Plug-ins](http://gnuarmeclipse.livius.net/blog/)
-- [Adacore GNAT GPL](http://libre.adacore.com/)
 
 # Debug
 - [OpenOCD](http://openocd.sourceforge.net/)
