@@ -27,4 +27,4 @@
 Knowledge base
 - [Opensource tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-tools)
 - [Opensource code](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-code)
-- [Open Hardware]()
+- [Opensource hardware](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-hardware)
