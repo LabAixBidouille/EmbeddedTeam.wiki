@@ -17,6 +17,9 @@
 - [CMSIS-DAP](https://github.com/mbedmicro/CMSIS-DAP)
 - [EMBedded SYStems REGister VIEW Eclipse Plugin](http://embsysregview.sourceforge.net/)
 
+# Simulator
+- [QEmu](http://wiki.qemu.org/Main_Page)
+
 # General purpose
 - [Code::Blocks](http://www.codeblocks.org/)
 - [CodeLite](http://codelite.org/)
