@@ -19,6 +19,7 @@
 
 # 6LowPan
 - [Contiki](http://www.contiki-os.org/) (RTOS+middleware/IPv6 stack)
+ - [Contiki on github](https://github.com/contiki-os/contiki)
 
 # Frameworks
 - [libopencm3](http://libopencm3.org/wiki/Main_Page) (Cortex-M peripheral drivers)
