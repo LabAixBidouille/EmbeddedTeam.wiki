@@ -1,5 +1,12 @@
-# Arduino API and libraries
+# Platforms
 - [Arduino base](https://github.com/arduino/Arduino)
+- [micropython](http://micropython.org/) (Python for Cortex-M devices)
+ - [micropython on github](https://github.com/micropython/micropython)
+- [Espruino](http://www.espruino.com/) (Javascript for MicroControllers)
+ - [Espruino on github](https://github.com/espruino/Espruino)
+- [mbed](http://mbed.org/) (Fast prototyping platform, driven by ARM Inc.)
+ - [mbed github](https://github.com/mbedmicro/mbed)
+
 
 # Middleware
 - [µGFX - The GUI library for microcontrollers](http://ugfx.org/)
@@ -14,9 +21,6 @@
 - [Contiki](http://www.contiki-os.org/) (RTOS+middleware/IPv6 stack)
 
 # Frameworks
-- [libopencm3](http://libopencm3.org/wiki/Main_Page)
- - [libopencm3 github](https://github.com/libopencm3/libopencm3)
- - [libopencm3 examples github](https://github.com/libopencm3/libopencm3-examples)
-- [mbed](http://mbed.org/)
- - [mbed github](https://github.com/mbedmicro/mbed)
-
+- [libopencm3](http://libopencm3.org/wiki/Main_Page) (Cortex-M peripheral drivers)
+ - [libopencm3 on github](https://github.com/libopencm3/libopencm3)
+ - [libopencm3 examples on github](https://github.com/libopencm3/libopencm3-examples)
