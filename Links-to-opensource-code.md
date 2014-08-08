@@ -1,5 +1,7 @@
 # Platforms
 - [Arduino base](https://github.com/arduino/Arduino)
+- [Cosa](http://cosa-arduino.blogspot.se/)
+ - [Cosa on github](https://github.com/mikaelpatel/Cosa)
 - [micropython](http://micropython.org/) (Python for Cortex-M devices)
  - [micropython on github](https://github.com/micropython/micropython)
 - [Espruino](http://www.espruino.com/) (Javascript for MicroControllers)
