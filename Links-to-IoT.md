@@ -1,14 +1,17 @@
+# Eclipse PAHO
+- [PAHO Project](http://projects.eclipse.org/projects/technology.paho)
+- [MQTT homepage](http://mqtt.org/)
+- [PAHO embedded implementation](http://www.eclipse.org/paho/clients/c/embedded-sn/)
 
-http://projects.eclipse.org/projects/technology.paho
-http://mqtt.org/
-http://www.eclipse.org/paho/clients/c/embedded-sn/
+# Harvard Sensor Networks Lab
 
+- [CodeBlue: Wireless Sensors for Medical Care](http://fiji.eecs.harvard.edu/CodeBlue)
+- [Mercury: A Wearable Sensor Network Platform for High-Fidelity Motion Analysis](http://fiji.eecs.harvard.edu/Mercury)
 
-http://fiji.eecs.harvard.edu/CodeBlue
-http://fiji.eecs.harvard.edu/Mercury
+# Home automation
+- [Homwire](http://homwire.com/)
+- [Lockitron](https://lockitron.com/)
 
-Home automation
-http://homwire.com/
-
-http://atmelcorporation.wordpress.com/2014/06/05/open-source-iot-with-contiki/
+# 6lowpan
+- [Contiki](http://atmelcorporation.wordpress.com/2014/06/05/open-source-iot-with-contiki/)
 
