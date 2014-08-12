@@ -10,6 +10,7 @@
 
 # Home automation
 - [Eclipse SmartHome](http://www.eclipse.org/smarthome/)
+- [OpenHAB](http://www.openhab.org/features-tech.html)
 - [OpenEnergyMonitor](http://openenergymonitor.org/emon/)
 - [Homwire](http://homwire.com/)
 - [Lockitron](https://lockitron.com/)
