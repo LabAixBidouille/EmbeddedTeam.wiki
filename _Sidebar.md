@@ -36,3 +36,4 @@ Knowledge base
 - [Opensource documentation](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-documentation)
 - [IoT](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-IoT)
 - [Community tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Community-tools)
+- [MOOC/CLOT](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/MOOC-engines)
