@@ -9,6 +9,7 @@
 - [Mercury: A Wearable Sensor Network Platform for High-Fidelity Motion Analysis](http://fiji.eecs.harvard.edu/Mercury)
 
 # Home automation
+- [Eclipse SmartHome](http://www.eclipse.org/smarthome/)
 - [OpenEnergyMonitor](http://openenergymonitor.org/emon/)
 - [Homwire](http://homwire.com/)
 - [Lockitron](https://lockitron.com/)
