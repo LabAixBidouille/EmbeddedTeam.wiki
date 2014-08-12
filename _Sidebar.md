@@ -34,3 +34,5 @@ Knowledge base
 - [Opensource code](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-code)
 - [Opensource hardware](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-hardware)
 - [Opensource documentation](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-documentation)
+- [IoT](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-IoT)
+- [Community tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Community-tools)
