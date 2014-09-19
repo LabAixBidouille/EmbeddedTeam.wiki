@@ -6,3 +6,4 @@ This means providing working tools and embedded firmware to other members. This 
 
 It could lead also to LAB embedded training session for members, from beginner to advanced levels.
 
+The team is open to everyone motivated!
