@@ -9,6 +9,8 @@
 - [mbed](http://mbed.org/) (Fast prototyping platform, driven by ARM Inc.)
  - [mbed github](https://github.com/mbedmicro/mbed)
 
+# Potential platforms
+- [OpenFrameworks] (http://openframeworks.cc) No port to Cortex-M yet but could be interesting to investigate
 
 # Middleware
 - [µGFX - The GUI library for microcontrollers](http://ugfx.org/)
