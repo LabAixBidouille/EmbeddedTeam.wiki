@@ -7,6 +7,7 @@
 - [Adacore GNAT GPL](http://libre.adacore.com/)
 
 # Embedded IDE
+- [CodeLite](http://codelite.org/)
 - [Em::Blocks](http://www.emblocks.org/) (not fully opensource)
 - [emIDE](http://emide.org/) (seems to be Segger JLink related)
 - [GNU ARM Eclipse Plug-ins](http://gnuarmeclipse.livius.net/blog/)
@@ -22,5 +23,4 @@
 
 # General purpose
 - [Code::Blocks](http://www.codeblocks.org/)
-- [CodeLite](http://codelite.org/)
 - [Orwell Dev-C++](http://orwelldevcpp.blogspot.fr/)
