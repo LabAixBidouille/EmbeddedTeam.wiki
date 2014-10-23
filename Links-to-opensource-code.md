@@ -29,3 +29,7 @@
 - [libopencm3](http://libopencm3.org/wiki/Main_Page) (Cortex-M peripheral drivers)
  - [libopencm3 on github](https://github.com/libopencm3/libopencm3)
  - [libopencm3 examples on github](https://github.com/libopencm3/libopencm3-examples)
+
+# Tests
+- [PlatformIO](http://platformio.ikravets.com/#!/)
+- [Travis CI](https://travis-ci.org/)
