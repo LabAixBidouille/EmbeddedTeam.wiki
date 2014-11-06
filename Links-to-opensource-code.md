@@ -14,6 +14,7 @@
 
 # Middleware
 - [µGFX - The GUI library for microcontrollers](http://ugfx.org/)
+- [OpenJPEG](http://www.openjpeg.org/)
 
 # RTOS
 - [Nuttx](http://www.nuttx.org/) (Embedded POSIX RTOS)
