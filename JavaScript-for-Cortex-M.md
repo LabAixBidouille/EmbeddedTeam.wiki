@@ -5,6 +5,16 @@
 ### Bring ATSAM4S pinout description for packages
 Create Espruino/boards/pins/atsam4s.ods from ATSAM4S datasheet 
 
+First columns are packages names and pin references, for example LQFP100, QFN48, etc...
+Next columns seems to be:
+- Signal names, as per device pinout
+- Pin type, *I/O* or *S*ystem
+- IO type? (FT or nothing)
+- After reset
+- Default
+
+Need clarification on this file format!!!
+
 ### Bring visual information about the board 
 Add Espruino/boards/img/SAM4S-Xplained.png 
 Create pins visual information from SAM4S-Xplained schematics
