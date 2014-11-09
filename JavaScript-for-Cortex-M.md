@@ -1,7 +1,8 @@
 # [Espruino](http://www.espruino.com) port for SAM4S-Xplained
 
 ## Step 1 - Bring information about the device and board
-### Espruino/boards/img/SAM4S-Xplained.png
+### Bring visual information about the board 
+Create Espruino/boards/img/SAM4S-Xplained.png from SAM4S-Xplained schematics
 
 * Image dimension: 1293px x 868px
 * Connectors and pins (from left to right)
