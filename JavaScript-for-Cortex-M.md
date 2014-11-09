@@ -25,11 +25,11 @@ Create pins visual information from SAM4S-Xplained schematics
         * bottom: PA3 PB2 PA31 PA12 GND
         * top: PA4 PB3 PA13 PA14 VDD_MAIN
     * J2 connector: 171px x 73px  @ (175px, 698px)
-        * bottom: PA22 PB13+PB0 PA17 PC13 GND
+        * bottom: PA22 PB0 PA17 PC13 GND
         * top: PC12 PB1 PA21 PC15 VDD_MAIN
     * J3 connector: 173px x 72px  @ (906 px, 71px)
-        * bottom: PA20 PA23 PA15 PA6+PA2 GND
-        * top: PA11+PA19 PA18 PA16 PC2 5V
+        * bottom: PA20 PA23 PA15 PA2 GND
+        * top: PA11 PA18 PA16 PC2 5V
     * J4 connector: 172px x 70px  @ (904px, 699px)
         * bottom: PA3 PB2 PA30 PA12 GND
         * top: PA4 PB3 PA13 PA14 5V
