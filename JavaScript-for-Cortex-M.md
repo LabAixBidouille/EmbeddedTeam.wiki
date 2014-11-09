@@ -1,8 +1,13 @@
 # [Espruino](http://www.espruino.com) port for SAM4S-Xplained
 
 ## Step 1 - Bring information about the device and board
+
+### Bring ATSAM4S pinout description for packages
+Create Espruino/boards/pins/atsam4s.ods from ATSAM4S datasheet 
+
 ### Bring visual information about the board 
-Create Espruino/boards/img/SAM4S-Xplained.png from SAM4S-Xplained schematics
+Add Espruino/boards/img/SAM4S-Xplained.png 
+Create pins visual information from SAM4S-Xplained schematics
 
 * Image dimension: 1293px x 868px
 * Connectors and pins (from left to right)
@@ -64,13 +69,8 @@ Create Espruino/boards/img/SAM4S-Xplained.png from SAM4S-Xplained schematics
     * SM: PA27/PA26
     * SR: PA29/PA28
 
-
-
-### Bring ATSAM4S pinout description for packages
-Create Espruino/boards/pins/atsam4s.ods from ATSAM4S datasheet 
-
 ### Bring board description
-Create Espruino/boards/SAM4S_XPLAINED.py
+Create Espruino/boards/SAM4S_XPLAINED.py  from SAM4S-Xplained schematics
 
 ## Step 2
 
