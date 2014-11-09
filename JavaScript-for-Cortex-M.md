@@ -5,9 +5,68 @@
 
 * Image dimension: 1293px x 868px
 * J1 connector: 172px x 74px  @ (171px, 71px)
+from left to right:
+bottom: PA3 PB2 PA31 PA12 GND
+top: PA4 PB3 PA13 PA14 VDD_MAIN
 * J2 connector: 171px x 73px  @ (175px, 698px)
+from left to right:
+bottom: PA22 PB13+PB0 PA17 PC13 GND
+top: PC12 PB1 PA21 PC15 VDD_MAIN
 * J3 connector: 173px x 72px  @ (906 px, 71px)
+from left to right:
+bottom: PA20 PA23 PA15 PA6+PA2 GND
+top: PA11+PA19 PA18 PA16 PC2 5V
 * J4 connector: 172px x 70px  @ (904px, 699px)
+from left to right:
+bottom: PA3 PB2 PA30 PA12 GND
+top: PA4 PB3 PA13 PA14 5V
+
+LED1: PC10
+LED2: PC17
+BP2: PA5
+
+JTAG/SWD:
+TDI: PB4
+TMS: PB6
+TCK: PB7
+TDO: PB5
+
+UART for VCP:
+PA9
+PA10
+
+USB device:
+DDM: PB10
+DDP: PB11
+
+Serial flash AT25DF321:
+NCS: PA5
+SCK: PA14
+SI: PA13
+SO: PA12
+
+OSC 32kHz:
+XIN: PA7
+XOUT: PA8
+
+OSC 12MHz:
+XIN: PB9
+XOUT: PB8
+
+2x512KB on 70ns external Static RAM (IS66WV51216DBLL):
+Address bus (A0-A18): PC18-PC31 PA18-PA20 PA0 PA1
+Data bus (D0-D7/D8-D15): PC0-PC7
+CS: PC14
+LB: PC15
+OE: PC11
+WE: PC8
+
+Capacitive Touch Slider:
+SL: PA25/PA24
+SM: PA27/PA26
+SR: PA29/PA28
+
+
 
 1. Espruino/boards/pins/atsam4s.ods
 1. Espruino/boards/SAM4S_XPLAINED.py
