@@ -23,6 +23,11 @@
 - TBD
 
 ***
+JavaScript 
+
+- [JavaScript for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/JavaScript-for-Cortex-M)
+
+***
 Ada
 
 - [Ada for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Ada-for-Cortex-M)
@@ -33,7 +38,6 @@ Forth
 - [Forth for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Forth-for-Cortex-M)
 
 ***
-
 Knowledge base
 - [Opensource tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-tools)
 - [Opensource code](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-opensource-code)
