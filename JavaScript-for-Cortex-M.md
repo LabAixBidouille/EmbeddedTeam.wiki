@@ -84,6 +84,14 @@ Create Espruino/boards/SAM4S_XPLAINED.py  from SAM4S-Xplained schematics
 
 ## Step 2
 
+*Espruino\targetlibs\arm* contains CMSIS API
+
+*Espruino\targetlibs\atsam4s* will contain ATSAM4S16C low-level drivers
+
+*Espruino\targets\sam4s-xplained\main.c* -> system startup
+
+*Espruino\targets\sam4s-xplained\jshardware.c* -> wrapper functions to low-level drivers
+
 ## Step 3
 
 ## Step 4
