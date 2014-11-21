@@ -1,6 +1,4 @@
-title: Embedded Team Monthly report, November 2014
-subtitle: 
-author: Thibaut VIARD
+class: center, middle
 
 # Progress
 1. ARM Cortex-M4 peripherals roughly presented: NVIC, Systick mainly
@@ -11,9 +9,13 @@ author: Thibaut VIARD
 - ex3_advanced_button: Blink LEDs when pressing a button (interrupt)
 - ex4_led_blink: Blink a LED every second using Systick
 
+---
+class: center, middle
 # News
 - Espruino port for SAM4S-Xplained began with step-by-step documentation
 
+---
+class: center, middle
 # Next
 - Trainee have to develop a simple example using SAM4S UART to exchange characters with a PC
 - Move on Espruino port and do first git pull request
