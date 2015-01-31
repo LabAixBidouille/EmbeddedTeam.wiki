@@ -7,14 +7,11 @@
 [LABBot](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/LABBot)
 
 - [LABBot hardware](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/LABBot-hardware)
-- TBD
-- TBD
+
 
 ***
 
-[TBN (Home-Automation)](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/ToBeNamed-(Home-Automation))
-- TBD
-- TBD
+[HomeSweetHome LAB project(Home Automation)](https://github.com/LabAixBidouille/HomeSweetHome)
 
 ***
 
