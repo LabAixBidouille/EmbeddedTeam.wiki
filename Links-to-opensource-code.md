@@ -31,6 +31,11 @@
  - [libopencm3 on github](https://github.com/libopencm3/libopencm3)
  - [libopencm3 examples on github](https://github.com/libopencm3/libopencm3-examples)
 
+# Bootloader
+- [OpenBLT](http://www.feaser.com/en/openblt.php)
+ - [OpenBLT source code on SourceForge](http://sourceforge.net/projects/openblt/)
+ - [Reprogram a microcontroller over a TCP/IP using the OpenBLT bootloader](https://github.com/avian2/openblt-tcp-boot)
+
 # Tests
 - [PlatformIO](http://platformio.ikravets.com/#!/)
 - [Travis CI](https://travis-ci.org/)
