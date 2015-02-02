@@ -12,6 +12,7 @@
 ***
 
 [HomeSweetHome LAB project(Home Automation)](https://github.com/LabAixBidouille/HomeSweetHome)
+[LAB Wiki documentation (in french)](http://wiki.labaixbidouille.com/index.php?title=Domotique)
 
 ***
 
