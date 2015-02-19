@@ -15,6 +15,7 @@
 # Debug
 - [OpenOCD](http://openocd.sourceforge.net/)
 - [pyOCD](https://github.com/mbedmicro/pyOCD)
+  - [pyOCD binaries](https://launchpad.net/gcc-arm-embedded-misc/pyocd-binary)
 - [CMSIS-DAP](https://github.com/mbedmicro/CMSIS-DAP)
 - [EMBedded SYStems REGister VIEW Eclipse Plugin](http://embsysregview.sourceforge.net/)
 
