@@ -44,6 +44,7 @@ Knowledge base
 - [IoT](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Links-to-IoT)
 - [Community tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Community-tools)
 - [MOOC/CLOT](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/MOOC-engines)
+- [Continuous build tools](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Continuous-build-tools)
 
 ***
 [Monthly reports](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Monthly-reports)
