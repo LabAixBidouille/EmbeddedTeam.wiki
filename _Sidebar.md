@@ -24,22 +24,22 @@
 ***
 Real-Time OS: NuttX
 
-- [NuttX for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/NuttX-for-Cortex-M)
+- [NuttX for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/NuttX-for-ARM-Cortex-M)
 
 ***
 JavaScript 
 
-- [JavaScript for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/JavaScript-for-Cortex-M)
+- [JavaScript for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/JavaScript-for-ARM-Cortex-M)
 
 ***
 Ada
 
-- [Ada for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Ada-for-Cortex-M)
+- [Ada for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Ada-for-ARM-Cortex-M)
 
 ***
 Forth
 
-- [Forth for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Forth-for-Cortex-M)
+- [Forth for ARM Cortex-M](https://github.com/LabAixBidouille/EmbeddedTeam/wiki/Forth-for-ARM-Cortex-M)
 
 ***
 Knowledge base
