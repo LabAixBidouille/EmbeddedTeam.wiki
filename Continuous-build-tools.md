@@ -11,6 +11,6 @@
 **Dependencies**
 - [Gemnasium](https://gemnasium.com/)
 
-Docs
+**Docs**
 - [ReadTheDocs](http://read-the-docs.readthedocs.org/en/latest/features.html)
 - [Inch CI](http://inch-ci.org/learn_more)
