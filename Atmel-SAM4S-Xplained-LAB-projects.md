@@ -2,5 +2,5 @@
 
 [Atmel SAM4S-Xplained web page](http://www.atmel.com/tools/sam4s-xpld.aspx)
 
-[Atmel SAM4S-Xplained store item](http://store.atmel.com/PartDetail.aspx?q=p:10500321#tc:description)
+[Atmel SAM4S-Xplained webdoc](http://www.atmel.com/webdoc/sam4s16xplained/index.html)
 
